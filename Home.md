@@ -9,6 +9,7 @@ Ecrit en C, Shell Unix, Perl, Tool Command Language, Python et C++ pour le multi
 Linus appelle tous ses projets d'après sa propre personne. Git veut dire "connard" en argo Britannique.
 La premiere version stable date du 21 décembre 2005, un an après le projet.
 
+   
 # Pourquoi avoir crée Git!
 
 La première utilisation est bien sûr de garder une trace des modifications. C’est un point très important :
