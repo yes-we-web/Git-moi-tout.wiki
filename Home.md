@@ -28,6 +28,7 @@ Source : http://nicolas.weeger.org/Pourquoi-utiliser-un-logiciel-de.html.
 source : https://gitforwindows.org/
 
 **Git pour Mac**
+
 Il existe plusieurs méthodes d’installation de Git sur un Mac. La plus facile est probablement d’installer les Xcode Command Line Tools. Sur Mavericks (10.9) ou postérieur, vous pouvez simplement essayer de lancer git dans le terminal la première fois. S’il n’est pas déjà installé, il vous demandera de le faire.
 Si vous souhaitez une version plus à jour, vous pouvez aussi l’installer à partir de l’installateur binaire. Un installateur de Git pour OS X est maintenu et disponible au téléchargement sur le site web de Git à
 
