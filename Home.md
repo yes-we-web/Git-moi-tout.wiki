@@ -18,4 +18,16 @@ La première utilisation est bien sûr de garder une trace des modifications. C�
 
 Le logiciel de gestion de version permet également de faciliter le travail entre plusieurs personnes. Chaque développeur travaille sur une copie des sources sur son propre ordinateur, puis quand il juge que sa version est correcte, il la transmet au logiciel de gestion de version, qui centralise les modifications. Les autres développeurs peuvent alors récupérer depuis cette base centrale la dernière version des fichiers.
 
-Source : http://nicolas.weeger.org/Pourquoi-utiliser-un-logiciel-de.html
+Source : http://nicolas.weeger.org/Pourquoi-utiliser-un-logiciel-de.html.
+
+  
+# Comment configurer son Git:
+  
+Définit le nom que vous voulez associer à toutes vos opérations de commit:
+$ git config --global user.name "[nom]".
+
+Définit l'émail que vous vouler associer à toutes vos opérations de commit:
+$ git config --global user.email "[adresse email]".
+
+Activer la colorisation de la sortie en ligne de commande:
+$ git config --global color.ui auto.
