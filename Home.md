@@ -20,7 +20,22 @@ Le logiciel de gestion de version permet également de faciliter le travail entr
 
 Source : http://nicolas.weeger.org/Pourquoi-utiliser-un-logiciel-de.html.
 
-   
+  
+# Installation Git
+
+GitHub fournit des clients desktop qui incluent une interface
+graphique pour les manipulations les plus courantes et une "an
+automatically updating command line edition of Git" pour les scénari
+avancés.
+
+**GitHub pour Windows**
+
+source : https://windows.github.com
+
+**GitHub pour Mac**
+
+source : https://mac.github.com
+ 
 # Comment configurer son Git :
   
 Définit le nom que vous voulez associer à toutes vos opérations de commit : 
