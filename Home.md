@@ -21,7 +21,7 @@ Le logiciel de gestion de version permet également de faciliter le travail entr
 Source : http://nicolas.weeger.org/Pourquoi-utiliser-un-logiciel-de.html.
 
    
-# Comment configurer son Git:
+# Comment configurer son Git :
   
 Définit le nom que vous voulez associer à toutes vos opérations de commit : 
 
