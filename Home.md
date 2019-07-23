@@ -23,19 +23,29 @@ Source : http://nicolas.weeger.org/Pourquoi-utiliser-un-logiciel-de.html.
   
 # Installation Git
 
-GitHub fournit des clients desktop qui incluent une interface
-graphique pour les manipulations les plus courantes et une "an
-automatically updating command line edition of Git" pour les scénari
-avancés.
+**Git pour Windows**
 
-**GitHub pour Windows**
+source : https://gitforwindows.org/
 
-source : https://windows.github.com
+**Git pour Mac**
+Il existe plusieurs méthodes d’installation de Git sur un Mac. La plus facile est probablement d’installer les Xcode Command Line Tools. Sur Mavericks (10.9) ou postérieur, vous pouvez simplement essayer de lancer git dans le terminal la première fois. S’il n’est pas déjà installé, il vous demandera de le faire.
+Si vous souhaitez une version plus à jour, vous pouvez aussi l’installer à partir de l’installateur binaire. Un installateur de Git pour OS X est maintenu et disponible au téléchargement sur le site web de Git à
 
-**GitHub pour Mac**
-
-source : https://mac.github.com
+source : http://git-scm.com/download/mac.
  
+**Installation sur Linux**
+
+Si vous voulez installer les outils basiques de Git sur Linux via un installateur binaire, vous pouvez généralement le faire au moyen de l’outil de gestion de paquet fourni avec votre distribution. Sur Fedora, par exemple, vous pouvez utiliser dnf :
+
+* $ dnf install git-all
+
+Sur une distribution basée sur Debian, telle que Ubuntu, essayer apt-get :
+
+
+* $ apt-get install git-all
+
+Pour plus d’options, des instructions d’installation sur différentes versions Unix sont disponibles sur le site web de Git, à http://git-scm.com/download/linux.
+
 # Comment configurer son Git :
   
 Définit le nom que vous voulez associer à toutes vos opérations de commit : 
