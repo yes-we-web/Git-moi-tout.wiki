@@ -20,14 +20,23 @@ Le logiciel de gestion de version permet également de faciliter le travail entr
 
 Source : http://nicolas.weeger.org/Pourquoi-utiliser-un-logiciel-de.html.
 
-  
+   
 # Comment configurer son Git:
   
-Définit le nom que vous voulez associer à toutes vos opérations de commit:
-$ git config --global user.name "[nom]".
+Définit le nom que vous voulez associer à toutes vos opérations de commit : 
+
+- $ git config --global user.name "[nom]".
+
 
 Définit l'émail que vous vouler associer à toutes vos opérations de commit:
-$ git config --global user.email "[adresse email]".
+
+
+- $ git config --global user.email "[adresse email]".
+
 
 Activer la colorisation de la sortie en ligne de commande:
-$ git config --global color.ui auto.
+
+
+- $ git config --global color.ui auto.
+
+Source : https://git-scm.com/book/fr/v1/Personnalisation-de-Git-Configuration-de-Git
