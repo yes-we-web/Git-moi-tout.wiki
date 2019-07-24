@@ -5,6 +5,7 @@
 ***
 
 Git est un logiciel de gestion de versions décentralisé open source crée par le Développeur Linus Torvalds ( le Papa de linux ) le 7/04/2005. Pour remplacer le programme propriétaire Bitkeeper car Larry McVoy, le créateur de BitKeeper ne donné pas la possibilité d'utiliser ce dernier gratuitement.
+
 Ecrit en C, Shell Unix, Perl, Tool Command Language, Python et C++ pour le multiplateforme.
 Linus appelle tous ses projets d'après sa propre personne. Git veut dire "connard" en argo Britannique.
 La premiere version stable date du 21 décembre 2005, un an après le projet.
@@ -29,40 +30,42 @@ source : https://gitforwindows.org/
 
 **Git pour Mac**
 
-Il existe plusieurs méthodes d’installation de Git sur un Mac. La plus facile est probablement d’installer les Xcode Command Line Tools. Sur Mavericks (10.9) ou postérieur, vous pouvez simplement essayer de lancer git dans le terminal la première fois. S’il n’est pas déjà installé, il vous demandera de le faire.
-Si vous souhaitez une version plus à jour, vous pouvez aussi l’installer à partir de l’installateur binaire. Un installateur de Git pour OS X est maintenu et disponible au téléchargement sur le site web de Git à
+Il y a plusieurs façons d’installation Git sur Mac. La plus facile est d’installer les Xcode Command Line Tools. Sur Mavericks (10.9). Ou vous pouvez lancer git depuis le terminal, S’il n’est pas déjà installé, il vous demandera de le faire.
+Si vous voulez une version à jour, installer le à partir de l’installateur Git pour OS X disponible en téléchargement sur le site web de Git 
 
 source : http://git-scm.com/download/mac.
  
 **Installation sur Linux**
 
-Si vous voulez installer les outils basiques de Git sur Linux via un installateur binaire, vous pouvez généralement le faire au moyen de l’outil de gestion de paquet fourni avec votre distribution. Sur Fedora, par exemple, vous pouvez utiliser dnf :
+Pour l'installation de Git sur Linux via un terminal, vous pouvez utiliser les lignes de code suivante en fessant bien attention à votre distributeur. Sur Fedora, par exemple, on utiliser dnf :
 
 * $ dnf install git-all
 
-Sur une distribution basée sur Debian, telle que Ubuntu, essayer apt-get :
+Pour un distributeur basée sur Debian, telle que Ubuntu, essayer apt-get :
 
 
 * $ apt-get install git-all
 
-Pour plus d’options, des instructions d’installation sur différentes versions Unix sont disponibles sur le site web de Git, à http://git-scm.com/download/linux.
+Si vous désirez plus d’options et d'instructions pour l'installation sur différentes versions Unix aller sur le 
+site web de Git, à http://git-scm.com/download/linux.
 
-# Comment configurer son Git :
+#configurer son Git :
   
-Définit le nom que vous voulez associer à toutes vos opérations de commit : 
+La configuration est plutôt simple, il vous faut définir le nom que vous voulez associer à toutes vos commit exemple : TonyStark
 
 * $ git config --global user.name "[nom]".
 
 
-Définit l'émail que vous vouler associer à toutes vos opérations de commit:
+puis il faut Définir l'émail que vous voulez associer à toutes vos commit exemple : tonystark@gmail.com
 
 
 * $ git config --global user.email "[adresse email]".
 
 
-Activer la colorisation de la sortie en ligne de commande:
+Pour finir, la colorisation de la sortie en ligne de commande:
 
 
 * $ git config --global color.ui auto.
 
+Pour plus d'information sur les différente configuration du Git, je vous invite à consulter cette page.
 Source : https://git-scm.com/book/fr/v1/Personnalisation-de-Git-Configuration-de-Git
