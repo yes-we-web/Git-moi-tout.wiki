@@ -4,7 +4,7 @@ Un Repo fait référence à un dépôt complétement vide et qui attend juste qu
 
 ***
 
-# c'est quoi une clef SSH (Secure SHell) ?
+# C'est quoi une clef SSH (Secure SHell) ?
 
 Une clef SSH est une clef informatique qui va permettre de transmettre des données de manière sécurisé entre ordinateurs.
 
@@ -20,6 +20,16 @@ Une clef SSH est tous d'abord une clef informatique qui est composée en 2 parti
 
 ***
 
-# quel est l'avantage d'utilisé un clef SSH ?
+# Quel est l'avantage d'utiliser une clef SSH ?
 
 Permet la transmission de données de manières UNIQUE et CHIFFRÉ d'une machine à une autres grâce à la partie Publique de la clef.
+
+***
+
+# Comment fonctionne le système de branche ?
+
+Lors de l'initialisation d'un dépôt Git dans un dossier de travail et la création d'un Repo GitHub une branche nommé Master est crée automatiquement.
+
+Le fait de crée des branches va permettre d'isolé le travaille fournit de la branche Master qui est la branche ULTIME ! Cette branche à pour rôle de stocké tous les travaux à jour et vérifié par le Lead Developer.
+
+C'est ce qui va permettre aux développeurs de travailler sur un espace de travaille toujours à jour en assurant une coordination d'organisation remarquable surtout en Team.
