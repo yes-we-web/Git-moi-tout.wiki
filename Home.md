@@ -51,12 +51,12 @@ site web de Git, à http://git-scm.com/download/linux.
 
 #configurer son Git :
   
-La configuration est plutôt simple, il vous faut définir le nom que vous voulez associer à toutes vos commit exemple : TonyStark
+La configuration est plutôt simple, il vous faut définir le nom que vous voulez associer à toutes vos commit exemple : TonyStark .
 
 * $ git config --global user.name "[nom]".
 
 
-puis il faut Définir l'émail que vous voulez associer à toutes vos commit exemple : tonystark@gmail.com
+Puis il faut Définir l'émail que vous voulez associer à toutes vos commit exemple : tonystark@gmail.com .
 
 
 * $ git config --global user.email "[adresse email]".
