@@ -13,6 +13,7 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 
+#### La commande nous dit qu'un fichier a été créer _MAIS_ git ne sait pas de quoi il s'agit, donc il nous faut l'ajouter. 
 ##### Pour résoudre ce problème il suffit juste de faire:
 
  $ git add nom-du-fichier.txt
