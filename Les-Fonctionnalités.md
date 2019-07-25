@@ -2,7 +2,7 @@
 
 Créer un nouveau dépôt ou obtenir un dépôt depuis une adresse URL/SSH existante.
 
-Pour Crée un dépôt local à partir du nom spécifié du dossier : 
+Pour Crée un dépôt local à partir du nom spécifié du dossier du projet : 
 
     $ git init [nom-du-dossier]
 
