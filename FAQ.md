@@ -14,6 +14,7 @@ Le fait de crée des branches va permettre d'isolé le travaille fournit de la b
 
 C'est ce qui va permettre aux développeurs de travailler sur un espace de travaille toujours à jour en assurant une coordination d'organisation remarquable surtout en Team.
 
+![](https://miro.medium.com/max/1104/1*PiduCtSA7kMwdPiMZo1nHw.jpeg)
 
 ***
 
