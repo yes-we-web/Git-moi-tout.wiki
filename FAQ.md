@@ -36,3 +36,5 @@ Une clef SSH est tous d'abord une clef informatique qui est composée en 2 parti
 # Quel est l'avantage d'utiliser une clef SSH ?
 
 Permet la transmission de données de manières UNIQUE et CHIFFRÉ d'une machine à une autres grâce à la partie Publique de la clef.
+
+![](https://miro.medium.com/max/1400/1*G5ZjrHVo13odLXYfuwMs7g.png)
