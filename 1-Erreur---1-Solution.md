@@ -2,6 +2,7 @@
 ### Sur la branche master, créer un fichier nom-du-fichier.txt, et faite un git status. Voici ce qui se passe:
 
 $ git status
+
 On branch master
 
 Initial commit
