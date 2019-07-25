@@ -8,7 +8,6 @@ Un Repo fait référence à un dépôt complétement vide et qui attend juste qu
 
 Une clef SSH est une clef informatique qui va permettre de transmettre des données de manière sécurisé entre ordinateurs.
 
-***
 
 # De quoi est composé une clef SSH ?
 
@@ -18,7 +17,6 @@ Une clef SSH est tous d'abord une clef informatique qui est composée en 2 parti
 
 * La partie Privée : Va servir à déchiffré un contenu
 
-***
 
 # Quel est l'avantage d'utiliser une clef SSH ?
 
