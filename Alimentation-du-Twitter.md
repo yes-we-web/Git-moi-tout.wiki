@@ -8,3 +8,7 @@
 
 ***
 # A quoi sert la commande git merge ?
+* à mettre nos repos sur git hub
+* à créer une nouvelle branche
+* à initialiser git dans un dossier
+* à mettre les changements d'une branche sur la branche master.
