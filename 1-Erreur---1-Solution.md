@@ -39,6 +39,6 @@ Changes not staged for commit:
 
 ## Dans ce cas la nous avons ajouter le fichier, puis nous l'avons modifié et Git nous dit en faisant un git status qu'un fichier a justement été modifié mais pas enregistré.
 
-## Donc nous réglons ce problème par: 
+### Donc nous réglons ce problème par: 
 
 $ git commit -m"[message descriptif]"
