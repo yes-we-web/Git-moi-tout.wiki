@@ -2,7 +2,7 @@
 
 Un Repo fait référence à un dépôt complétement vide et qui attend juste qu'on y remplisse chaque étagères.
 
-![](https://www.google.com/search?q=entrepot+vide&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjr5N2B4s_jAhUL7eAKHWjrDKsQ_AUIESgB&biw=1296&bih=630#imgrc=t9qLndrd5AcDnM:)
+![](https://www.google.com/search?q=entrepot+vide&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjr5N2B4s_jAhUL7eAKHWjrDKsQ_AUIESgB&biw=1296&bih=630#imgrc=t9qLndrd5AcDnM :)
 
 ***
 
