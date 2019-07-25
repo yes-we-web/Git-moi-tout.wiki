@@ -31,6 +31,7 @@ Une clef SSH est tous d'abord une clef informatique qui est composée en 2 parti
 
 * La partie Privée : Va servir à déchiffré un contenu
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyeNnATyTamvw0cr7Pb9cF4Epcf-CUk7ULKTbUyPE6PQuo6U-gXw)
 
 # Quel est l'avantage d'utiliser une clef SSH ?
 
